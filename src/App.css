@@ -1,0 +1,84 @@
+.root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f7f6; 
+
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #f1f1f1; 
+  color: #000000;
+}
+
+/* Estrutura principal: Flexbox para manter o rodapé sempre no final da tela */
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Barra de Navegação */
+.navbar {
+  background-color: rgb(156, 0, 0);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  position: sticky;
+  top: 0;
+}
+
+/* Links do Menu */
+/* Links do Menu - Ajuste na cor inicial para aparecer no fundo vermelho */
+.navbar a {
+  text-decoration: none;
+  color: #ffffff; /* Texto branco para contrastar com o fundo vermelho */
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+/* Efeito ao passar o mouse - AGORA FUNCIONANDO */
+.navbar a:hover {
+  background-color: #e10000; /* Fundo preto ao passar o mouse */
+  color: #ffffff;  
+  box-shadow: 2px 8px 8px 0 rgba(29, 29, 29, 0.2);          /* Texto branco para garantir leitura */
+}
+
+/* Classe de botão ativo (O NavLink aplica isso automaticamente) */
+.navbar a.active {
+  background-color: rgb(196, 0, 0); 
+  color: #ffffff;
+}
+
+/* Área de Conteúdo Principal */
+.content {
+  flex: 1; 
+  margin: 2.5rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  /* box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01); */
+  animation: fadeIn 0.4s ease-out;
+}
+
+/* Rodapé */
+.footer {
+  background-color: rgb(156, 0, 0)  ; 
+  color: #ffffff;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.9rem;
+  margin-top: 0;
+}
